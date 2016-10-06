@@ -9,4 +9,8 @@ Forget no more :)
 ![Data Annotations](https://lh4.googleusercontent.com/zwGTnxJ6qJfIXiPIXbz-QTUCyK__Mo3DYI9mHdHkwK4z4TtVZOA1SvKgjWwX6O0uIt0jEOz_xox8R2U=w1366-h634-rw)
 
 ###SmartExcelResult
-**ExcelResultStream (MemoryStream)** - Excel memory stream result.
+**ExcelResultStream (MemoryStream)** - Validated Excel memory stream result / .
+**WithError (boolean) -** Rreturns true if the error.
+**TotalUpdated (int) **
+**TotalUploaded (int) **
+**ExceptionError (string)-** - If unexpectected error happened you can see the Exception Error.
