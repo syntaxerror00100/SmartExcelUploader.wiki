@@ -1,1 +1,1 @@
-Welcome to the SmartExcelUploader wiki!
+Forget no more :)
