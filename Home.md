@@ -12,11 +12,11 @@ Forget no more :)
 ###SmartExcelResult
 * **ExcelResultStream (MemoryStream) -** Validated Excel memory stream result.
 
-* **WithError (bolean)** - Rreturns true if e error.
+* **WithError (boolean)** - Rreturns true if e error.
 
-* **TotalUpdat (int)**
+* **TotalUpdate (int)**
 
-* **TotalUploed (int)**
+* **TotalUploded (int)**
 
 * **ExceptionError (string)-** If unexpected error happened you can see the Exception Error.
 
